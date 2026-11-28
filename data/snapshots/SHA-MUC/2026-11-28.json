@@ -1,6 +1,6 @@
 {
  "route_id": "SHA-MUC",
- "fetched_at": "2026-11-28T15:38+00:00",
+ "fetched_at": "2026-11-28T23:40+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -128,22 +128,6 @@
     "D7": {
      "price": 275,
      "flight_number": "331",
-     "transfers": 2
-    }
-   }
-  },
-  "2027-02-05": {
-   "min": {
-    "price": 494,
-    "airline": "9C",
-    "flight_number": "7293",
-    "transfers": 2,
-    "link": "/search/SHA0502MUC1?t=EY18018663001801937400001605PVGBKKAUHMUC_c0cc5902f7c64f1bb11e91b82c70a805_44506&search_date=21112026&expected_price_uuid=01a1ff80-c3f1-8030-a77e-00ae4852dcd1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=amF5qbR6fZ1IKbQ3as65bQ&expected_price_source=share&expected_price_currency=eur&expected_price=494"
-   },
-   "by_airline": {
-    "9C": {
-     "price": 494,
-     "flight_number": "7293",
      "transfers": 2
     }
    }
