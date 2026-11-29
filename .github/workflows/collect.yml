@@ -31,8 +31,13 @@ jobs:
       - name: Run collector
         env:
           TP_TOKEN: ${{ secrets.TP_TOKEN }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
+          # Phone pushes turned off on request (2026-11-29) - the user tracks
+          # fares in Google Flights instead. With no NTFY_TOPIC in the env the
+          # notify module finds no configured channel and only logs the alert,
+          # so collection and the site keep working. To turn pushes back on,
+          # restore these two lines; the NTFY_TOPIC secret is still in place.
+          # NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          # NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
           # Phase 5: once both are set, the collector reads its watchlist
           # from the Worker's KV instead of collector/watchlist.json.
           WORKER_URL: ${{ secrets.WORKER_URL }}
