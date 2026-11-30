@@ -1,25 +1,9 @@
 {
  "route_id": "SHA-MUC",
- "fetched_at": "2026-11-30T00:15+00:00",
+ "fetched_at": "2026-11-30T19:25+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
-  "2026-11-30": {
-   "min": {
-    "price": 422,
-    "airline": "GF",
-    "flight_number": "125",
-    "transfers": 1,
-    "link": "/search/SHA3011MUC1?t=GF17960580001796103900001185PVGBAHMUC_5f2e9dc99a34d291ef2e8d31e93bcfb5_38097&search_date=26112026&expected_price_uuid=01a21736-1b25-8030-a33e-ae281cf5c3e8&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=QEBwOz0MS6uNs6j6vudHxw&expected_price_source=share&expected_price_currency=eur&expected_price=422"
-   },
-   "by_airline": {
-    "GF": {
-     "price": 422,
-     "flight_number": "125",
-     "transfers": 1
-    }
-   }
-  },
   "2026-12-13": {
    "min": {
     "price": 295,
@@ -31,6 +15,22 @@
    "by_airline": {
     "D7": {
      "price": 295,
+     "flight_number": "331",
+     "transfers": 2
+    }
+   }
+  },
+  "2026-12-09": {
+   "min": {
+    "price": 299,
+    "airline": "D7",
+    "flight_number": "331",
+    "transfers": 2,
+    "link": "/search/SHA0912MUC1?t=D717967801001796921700002780PVGKULSAWMUC_b7a266d8a7ffe5c212b054050d804a60_26733&search_date=30112026&expected_price_uuid=01a22c31-1932-8030-293a-f4473b610629&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=osf0HIsJlkGGMcJm72CKmQ&expected_price_source=share&expected_price_currency=eur&expected_price=299"
+   },
+   "by_airline": {
+    "D7": {
+     "price": 299,
      "flight_number": "331",
      "transfers": 2
     }
