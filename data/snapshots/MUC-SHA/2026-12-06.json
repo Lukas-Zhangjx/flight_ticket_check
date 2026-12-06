@@ -1,6 +1,6 @@
 {
  "route_id": "MUC-SHA",
- "fetched_at": "2026-12-06T00:03+00:00",
+ "fetched_at": "2026-12-06T15:45+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -16,22 +16,6 @@
     "VY": {
      "price": 453,
      "flight_number": "1165",
-     "transfers": 2
-    }
-   }
-  },
-  "2026-12-06": {
-   "min": {
-    "price": 479,
-    "airline": "VF",
-    "flight_number": "42",
-    "transfers": 2,
-    "link": "/search/MUC0612SHA1?t=DV17965644001796706000001940MUCSAWISTCITPVG_dd6851155d7d1c6521a9b2f92025703a_43109&search_date=02122026&expected_price_uuid=01a237b7-2717-8030-a9e8-851d968cb59a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YgzGKWsReAviko3I9osZ-w&expected_price_source=share&expected_price_currency=eur&expected_price=479"
-   },
-   "by_airline": {
-    "VF": {
-     "price": 479,
-     "flight_number": "42",
      "transfers": 2
     }
    }
