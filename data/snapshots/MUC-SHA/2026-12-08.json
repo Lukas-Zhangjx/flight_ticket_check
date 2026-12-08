@@ -1,6 +1,6 @@
 {
  "route_id": "MUC-SHA",
- "fetched_at": "2026-12-08T06:05+00:00",
+ "fetched_at": "2026-12-08T18:40+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -17,22 +17,6 @@
      "price": 480,
      "flight_number": "1024",
      "transfers": 2
-    }
-   }
-  },
-  "2026-12-08": {
-   "min": {
-    "price": 482,
-    "airline": "GF",
-    "flight_number": "86",
-    "transfers": 1,
-    "link": "/search/MUC0812SHA1?t=GF17967282001796817300001065MUCBAHPVG_968b1036f12ffc186bb0a397acccd623_43466&search_date=05122026&expected_price_uuid=01a24629-cfcf-8030-a065-5f242fa7d447&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=UOx7uVyHRYRj0yGlH5lgdQ&expected_price_source=share&expected_price_currency=eur&expected_price=482"
-   },
-   "by_airline": {
-    "GF": {
-     "price": 482,
-     "flight_number": "86",
-     "transfers": 1
     }
    }
   },
