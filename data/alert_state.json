@@ -53,9 +53,9 @@
    "2026-12-29": 498,
    "2026-12-30": 496,
    "2026-12-31": 508,
-   "2027-01-06": 405,
-   "2027-01-28": 411,
-   "2027-02-01": 459
+   "2027-01-06": 404,
+   "2027-01-28": 410,
+   "2027-02-01": 458
   },
   "SHA-MUC": {
    "2027-04-04": 340,
@@ -98,19 +98,11 @@
    "2026-12-07": 367,
    "2026-12-12": 368,
    "2026-12-18": 335,
-   "2026-12-19": 402,
-   "2026-12-21": 371
+   "2026-12-19": 401,
+   "2026-12-21": 370
   }
  },
  "seen_rss": [
-  "https://travelfree.info/?p=280548",
-  "https://travelfree.info/?p=280367",
-  "https://www.urlaubspiraten.de/pauschalreisen/bernstein-acamed-sachsen-anhalt",
-  "https://www.urlaubspiraten.de/pauschalreisen/asiens-highlights-singapur-und-bali-entdecken",
-  "https://www.urlaubspiraten.de/fluege/condor-eintagsfliegen",
-  "https://www.urlaubspiraten.de/sonstiges/playmobil-funpark-plus-hotel",
-  "https://www.urlaubspiraten.de/hotels/living-hotel-grosser-kurfuerst-berlin",
-  "https://www.urlaubspiraten.de/pauschalreisen/aluasoul-carolina-mallorca",
   "https://www.urlaubspiraten.de/hotels/holidu-oetztal-soelden",
   "https://www.urlaubspiraten.de/hotels/savoy-westend-hotel-karlsbad",
   "https://www.urlaubspiraten.de/kreuzfahrten/westeuropa-msc-preziosa",
@@ -602,7 +594,15 @@
   "https://travelfree.info/?p=156375",
   "https://travelfree.info/?p=117291",
   "https://travelfree.info/?p=241452",
-  "https://travelfree.info/?p=312309"
+  "https://travelfree.info/?p=312309",
+  "https://www.urlaubspiraten.de/pauschalreisen/kapstadt-sudafrika-pauschal-paket",
+  "https://www.urlaubspiraten.de/hotels/dresden-penck-hotel",
+  "https://travel-dealz.de/?post_type=news&p=493174",
+  "https://travel-dealz.de/?post_type=deal&p=471739#493114",
+  "https://travel-dealz.de/?p=69256#493062",
+  "https://travel-dealz.de/?post_type=deal&p=429463#492890",
+  "https://www.fly4free.com/?p=784823",
+  "https://travelfree.info/?p=305148"
  ],
  "seen_feeds": [
   "https://www.urlaubspiraten.de/feed",
