@@ -1,6 +1,6 @@
 {
  "route_id": "SHA-MUC",
- "fetched_at": "2026-12-11T09:14+00:00",
+ "fetched_at": "2026-12-11T23:40+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -32,22 +32,6 @@
     "CA": {
      "price": 368,
      "flight_number": "8358",
-     "transfers": 2
-    }
-   }
-  },
-  "2026-12-12": {
-   "min": {
-    "price": 368,
-    "airline": "VJ",
-    "flight_number": "6011",
-    "transfers": 2,
-    "link": "/search/SHA1212MUC1?t=EY17970420001797141600002080PVGHANAUHMUC_86ec039805f6e26008ca3cdefe157541_33332&search_date=08122026&expected_price_uuid=01a25441-cd0b-8031-6dae-884fa5e9612a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=i32_TTrUweelYUsxpj1DGg&expected_price_source=share&expected_price_currency=eur&expected_price=368"
-   },
-   "by_airline": {
-    "VJ": {
-     "price": 368,
-     "flight_number": "6011",
      "transfers": 2
     }
    }
@@ -129,6 +113,38 @@
      "price": 436,
      "flight_number": "125",
      "transfers": 1
+    }
+   }
+  },
+  "2027-03-16": {
+   "min": {
+    "price": 377,
+    "airline": "VJ",
+    "flight_number": "6011",
+    "transfers": 2,
+    "link": "/search/SHA1603MUC1?t=CA18051636001805265300002115PVGHANPEKMUC_ba4a3c6320ef7164e6836f00b578a90c_33668&search_date=11122026&expected_price_uuid=01a2659c-36fb-8031-2853-63256ad6866a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aD2P_H9D-ldyU2yYWXd1Mw&expected_price_source=share&expected_price_currency=eur&expected_price=377"
+   },
+   "by_airline": {
+    "VJ": {
+     "price": 377,
+     "flight_number": "6011",
+     "transfers": 2
+    }
+   }
+  },
+  "2027-03-17": {
+   "min": {
+    "price": 380,
+    "airline": "VJ",
+    "flight_number": "6011",
+    "transfers": 2,
+    "link": "/search/SHA1703MUC1?t=CA18052500001805351700002115PVGHANPEKMUC_6a998a3b8a9563814dcf725feca7e491_33942&search_date=11122026&expected_price_uuid=01a2659c-534c-8030-2115-c3bae8aecda5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aD2P_H9D-ldyU2yYWXd1Mw&expected_price_source=share&expected_price_currency=eur&expected_price=380"
+   },
+   "by_airline": {
+    "VJ": {
+     "price": 380,
+     "flight_number": "6011",
+     "transfers": 2
     }
    }
   }
