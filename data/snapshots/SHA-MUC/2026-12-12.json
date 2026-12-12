@@ -1,0 +1,152 @@
+{
+ "route_id": "SHA-MUC",
+ "fetched_at": "2026-12-12T09:34+00:00",
+ "currency": "EUR",
+ "source": "travelpayouts-cache",
+ "dates": {
+  "2026-12-20": {
+   "min": {
+    "price": 368,
+    "airline": "CA",
+    "flight_number": "8358",
+    "transfers": 2,
+    "link": "/search/SHA2012MUC1?t=CA17978010001797856800001350PVGPEKISTSAWMUC_a4183b2a9e77c2546451bbf003b2d9ea_33021&search_date=09122026&expected_price_uuid=01a25ba0-2a18-8030-2ac3-f236638e1ee7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=m7jIVvlPOJVBkTigItG8yw&expected_price_source=share&expected_price_currency=eur&expected_price=368"
+   },
+   "by_airline": {
+    "CA": {
+     "price": 368,
+     "flight_number": "8358",
+     "transfers": 2
+    }
+   }
+  },
+  "2026-12-18": {
+   "min": {
+    "price": 370,
+    "airline": "VN",
+    "flight_number": "533",
+    "transfers": 1,
+    "link": "/search/SHA1812MUC1?t=VN17976075001797660300001300PVGHANMUC_fec6b398edb81b5cd6b243a7cad17b18_33117&search_date=12122026&expected_price_uuid=01a267ce-e4ed-8030-ae41-1970fe1a23ae&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=m233z3jDsN7nPWajbYriog&expected_price_source=share&expected_price_currency=eur&expected_price=370"
+   },
+   "by_airline": {
+    "VN": {
+     "price": 370,
+     "flight_number": "533",
+     "transfers": 1
+    }
+   }
+  },
+  "2026-12-21": {
+   "min": {
+    "price": 370,
+    "airline": "MU",
+    "flight_number": "2154",
+    "transfers": 2,
+    "link": "/search/SHA2112MUC1?t=MU17978562001797943200001870SHAXIYISTSAWMUC_ee9bb7a6329512a29bdd86ccc00a85ef_33189&search_date=09122026&expected_price_uuid=01a25ba0-dc79-8030-65d9-ab63d8efef69&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gkYxihA0RkV-IV0EbYDSlQ&expected_price_source=share&expected_price_currency=eur&expected_price=370"
+   },
+   "by_airline": {
+    "MU": {
+     "price": 370,
+     "flight_number": "2154",
+     "transfers": 2
+    }
+   }
+  },
+  "2026-12-13": {
+   "min": {
+    "price": 373,
+    "airline": "VN",
+    "flight_number": "533",
+    "transfers": 1,
+    "link": "/search/SHA1312MUC1?t=VN17971755001797228300001300PVGHANMUC_5ea6472453322b54d131888b0ba38d22_33781&search_date=08122026&expected_price_uuid=01a25441-992d-8030-ee67-caf222a6ae6f&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=m233z3jDsN7nPWajbYriog&expected_price_source=share&expected_price_currency=eur&expected_price=373"
+   },
+   "by_airline": {
+    "VN": {
+     "price": 373,
+     "flight_number": "533",
+     "transfers": 1
+    }
+   }
+  },
+  "2026-12-22": {
+   "min": {
+    "price": 384,
+    "airline": "CZ",
+    "flight_number": "6998",
+    "transfers": 2,
+    "link": "/search/SHA2212MUC1?t=CZ17979288001798029600002100SHAURCISTSAWMUC_cd454e29f24c0fd292a10b8c1758c79a_34409&search_date=09122026&expected_price_uuid=01a25ba1-91d5-8030-6eca-1ff57c4b7f08&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=0AnsJz2R0TVBljEvgLfAAQ&expected_price_source=share&expected_price_currency=eur&expected_price=384"
+   },
+   "by_airline": {
+    "CZ": {
+     "price": 384,
+     "flight_number": "6998",
+     "transfers": 2
+    }
+   }
+  },
+  "2026-12-19": {
+   "min": {
+    "price": 401,
+    "airline": "EY",
+    "flight_number": "867",
+    "transfers": 1,
+    "link": "/search/SHA1912MUC1?t=EY17977041001797746400001125PVGAUHMUC_91a23d0c0f5bb2121dce3acbc370fe78_35969&search_date=09122026&expected_price_uuid=01a25b9f-3e9a-8031-25e6-978d6f766100&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q4pYKHLZ2JYiT-zOUhgAcg&expected_price_source=share&expected_price_currency=eur&expected_price=401"
+   },
+   "by_airline": {
+    "EY": {
+     "price": 401,
+     "flight_number": "867",
+     "transfers": 1
+    }
+   }
+  },
+  "2027-01-03": {
+   "min": {
+    "price": 436,
+    "airline": "GF",
+    "flight_number": "125",
+    "transfers": 1,
+    "link": "/search/SHA0301MUC1?t=GF17989956001799041500001185PVGBAHMUC_949fc748a24bafc35142d0ed3e140808_39455&search_date=07122026&expected_price_uuid=01a251cb-65ae-8030-e2b9-b90e5db6f20f&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=QEBwOz0MS6uNs6j6vudHxw&expected_price_source=share&expected_price_currency=eur&expected_price=436"
+   },
+   "by_airline": {
+    "GF": {
+     "price": 436,
+     "flight_number": "125",
+     "transfers": 1
+    }
+   }
+  },
+  "2027-03-16": {
+   "min": {
+    "price": 377,
+    "airline": "VJ",
+    "flight_number": "6011",
+    "transfers": 2,
+    "link": "/search/SHA1603MUC1?t=CA18051636001805265300002115PVGHANPEKMUC_ba4a3c6320ef7164e6836f00b578a90c_33668&search_date=11122026&expected_price_uuid=01a2659c-36fb-8031-2853-63256ad6866a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aD2P_H9D-ldyU2yYWXd1Mw&expected_price_source=share&expected_price_currency=eur&expected_price=377"
+   },
+   "by_airline": {
+    "VJ": {
+     "price": 377,
+     "flight_number": "6011",
+     "transfers": 2
+    }
+   }
+  },
+  "2027-03-17": {
+   "min": {
+    "price": 380,
+    "airline": "VJ",
+    "flight_number": "6011",
+    "transfers": 2,
+    "link": "/search/SHA1703MUC1?t=CA18052500001805351700002115PVGHANPEKMUC_6a998a3b8a9563814dcf725feca7e491_33942&search_date=11122026&expected_price_uuid=01a2659c-534c-8030-2115-c3bae8aecda5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aD2P_H9D-ldyU2yYWXd1Mw&expected_price_source=share&expected_price_currency=eur&expected_price=380"
+   },
+   "by_airline": {
+    "VJ": {
+     "price": 380,
+     "flight_number": "6011",
+     "transfers": 2
+    }
+   }
+  }
+ }
+}
