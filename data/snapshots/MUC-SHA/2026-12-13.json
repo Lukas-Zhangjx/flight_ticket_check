@@ -1,25 +1,9 @@
 {
  "route_id": "MUC-SHA",
- "fetched_at": "2026-12-13T07:33+00:00",
+ "fetched_at": "2026-12-13T21:51+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
-  "2026-12-13": {
-   "min": {
-    "price": 517,
-    "airline": "PC",
-    "flight_number": "1022",
-    "transfers": 3,
-    "link": "/search/MUC1312SHA1?t=DV17971728001797310800001880MUCSAWSCOCITPVG_90db6e5de2dc5772068cd3c6f020996a_45889&search_date=10122026&expected_price_uuid=01a261aa-6a62-8030-ec76-fde0c9c0b480&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3V2IYxycpqAXXdr-JAgBWA&expected_price_source=share&expected_price_currency=eur&expected_price=517"
-   },
-   "by_airline": {
-    "PC": {
-     "price": 517,
-     "flight_number": "1022",
-     "transfers": 3
-    }
-   }
-  },
   "2026-12-17": {
    "min": {
     "price": 524,
@@ -32,6 +16,22 @@
     "PC": {
      "price": 524,
      "flight_number": "1020",
+     "transfers": 3
+    }
+   }
+  },
+  "2026-12-30": {
+   "min": {
+    "price": 539,
+    "airline": "JU",
+    "flight_number": "343",
+    "transfers": 3,
+    "link": "/search/MUC3012SHA1?t=DV17986617001798779600001545MUCBEGISTCITPVG_91840cb7e93d42251a5b1510da30b606_48290&search_date=13122026&expected_price_uuid=01a26f11-079e-8030-e730-609ff5874f43&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=L2KnELM3ZpoJptWK1JbUAA&expected_price_source=share&expected_price_currency=eur&expected_price=539"
+   },
+   "by_airline": {
+    "JU": {
+     "price": 539,
+     "flight_number": "343",
      "transfers": 3
     }
    }
