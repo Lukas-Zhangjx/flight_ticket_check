@@ -1,6 +1,6 @@
 {
  "route_id": "SHA-MUC",
- "fetched_at": "2026-12-16T08:33+00:00",
+ "fetched_at": "2026-12-16T17:21+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -49,38 +49,6 @@
      "price": 370,
      "flight_number": "533",
      "transfers": 1
-    }
-   }
-  },
-  "2026-12-21": {
-   "min": {
-    "price": 370,
-    "airline": "MU",
-    "flight_number": "2154",
-    "transfers": 2,
-    "link": "/search/SHA2112MUC1?t=MU17978562001797943200001870SHAXIYISTSAWMUC_ee9bb7a6329512a29bdd86ccc00a85ef_33189&search_date=09122026&expected_price_uuid=01a25ba0-dc79-8030-65d9-ab63d8efef69&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gkYxihA0RkV-IV0EbYDSlQ&expected_price_source=share&expected_price_currency=eur&expected_price=370"
-   },
-   "by_airline": {
-    "MU": {
-     "price": 370,
-     "flight_number": "2154",
-     "transfers": 2
-    }
-   }
-  },
-  "2026-12-22": {
-   "min": {
-    "price": 384,
-    "airline": "CZ",
-    "flight_number": "6998",
-    "transfers": 2,
-    "link": "/search/SHA2212MUC1?t=CZ17979288001798029600002100SHAURCISTSAWMUC_cd454e29f24c0fd292a10b8c1758c79a_34409&search_date=09122026&expected_price_uuid=01a25ba1-91d5-8030-6eca-1ff57c4b7f08&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=0AnsJz2R0TVBljEvgLfAAQ&expected_price_source=share&expected_price_currency=eur&expected_price=384"
-   },
-   "by_airline": {
-    "CZ": {
-     "price": 384,
-     "flight_number": "6998",
-     "transfers": 2
     }
    }
   },
