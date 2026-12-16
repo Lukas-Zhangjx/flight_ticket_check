@@ -1,6 +1,6 @@
 {
  "route_id": "MUC-SHA",
- "fetched_at": "2026-12-16T02:26+00:00",
+ "fetched_at": "2026-12-16T08:33+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -36,22 +36,6 @@
     }
    }
   },
-  "2027-01-06": {
-   "min": {
-    "price": 404,
-    "airline": "CA",
-    "flight_number": "962",
-    "transfers": 2,
-    "link": "/search/MUC0601SHA1?t=CA17992386001799363100001655MUCPEKHKGPVG_a67a5e6d318cfea822fdb8e6d22369ac_36376&search_date=09122026&expected_price_uuid=01a25998-497a-8031-6294-fed32c2d484b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YfdhdgV4PptX6ukguGD6Og&expected_price_source=share&expected_price_currency=eur&expected_price=404"
-   },
-   "by_airline": {
-    "CA": {
-     "price": 404,
-     "flight_number": "962",
-     "transfers": 2
-    }
-   }
-  },
   "2027-01-28": {
    "min": {
     "price": 410,
@@ -64,22 +48,6 @@
     "PC": {
      "price": 410,
      "flight_number": "1020",
-     "transfers": 2
-    }
-   }
-  },
-  "2027-01-05": {
-   "min": {
-    "price": 413,
-    "airline": "VF",
-    "flight_number": "42",
-    "transfers": 2,
-    "link": "/search/MUC0501SHA1?t=3U17991564001799317800002270MUCSAWISTTFUPVG_bf42537ccfaf533b38b8dee2d3670b51_37178&search_date=09122026&expected_price_uuid=01a25996-ea0b-8030-afd8-e565fcfb882f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WR1T4mo018SJfXdXxaQenA&expected_price_source=share&expected_price_currency=eur&expected_price=413"
-   },
-   "by_airline": {
-    "VF": {
-     "price": 413,
-     "flight_number": "42",
      "transfers": 2
     }
    }
