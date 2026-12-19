@@ -1,6 +1,6 @@
 {
  "route_id": "MUC-SHA",
- "fetched_at": "2026-12-19T12:25+00:00",
+ "fetched_at": "2026-12-19T21:17+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -52,22 +52,6 @@
     }
    }
   },
-  "2026-12-19": {
-   "min": {
-    "price": 689,
-    "airline": "TK",
-    "flight_number": "5042",
-    "transfers": 4,
-    "link": "/search/MUC1912SHA1?t=DV17977131001797880500002370MUCSAWISTCITURCTYNSHA_23276bcecc389fab0d7b0934bdb3be40_61322&search_date=18122026&expected_price_uuid=01a28780-2e93-8030-2d6f-942f4a681770&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xROSTqgyQjMYLUWR3Y7VSg&expected_price_source=share&expected_price_currency=eur&expected_price=689"
-   },
-   "by_airline": {
-    "TK": {
-     "price": 689,
-     "flight_number": "5042",
-     "transfers": 4
-    }
-   }
-  },
   "2027-01-12": {
    "min": {
     "price": 394,
@@ -100,6 +84,22 @@
     }
    }
   },
+  "2027-01-25": {
+   "min": {
+    "price": 407,
+    "airline": "VF",
+    "flight_number": "42",
+    "transfers": 2,
+    "link": "/search/MUC2501SHA1?t=CZ18008844001801048200002310MUCSAWISTPKXSHA_f9dc84ac5f59fe6db29e15b5821c9391_36181&search_date=19122026&expected_price_uuid=01a28ebf-1481-8031-2b0a-1895d7508db4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6U1dmjmUttE8ehJD6dQl8Q&expected_price_source=share&expected_price_currency=eur&expected_price=407"
+   },
+   "by_airline": {
+    "VF": {
+     "price": 407,
+     "flight_number": "42",
+     "transfers": 2
+    }
+   }
+  },
   "2027-01-17": {
    "min": {
     "price": 407,
@@ -111,22 +111,6 @@
    "by_airline": {
     "VF": {
      "price": 407,
-     "flight_number": "42",
-     "transfers": 2
-    }
-   }
-  },
-  "2027-01-25": {
-   "min": {
-    "price": 411,
-    "airline": "VF",
-    "flight_number": "42",
-    "transfers": 2,
-    "link": "/search/MUC2501SHA1?t=CZ18008844001801048200002310MUCSAWISTPKXSHA_f9dc84ac5f59fe6db29e15b5821c9391_36336&search_date=18122026&expected_price_uuid=01a28ac9-e9c6-8031-6dae-7db8025c1298&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6U1dmjmUttE8ehJD6dQl8Q&expected_price_source=share&expected_price_currency=eur&expected_price=411"
-   },
-   "by_airline": {
-    "VF": {
-     "price": 411,
      "flight_number": "42",
      "transfers": 2
     }
