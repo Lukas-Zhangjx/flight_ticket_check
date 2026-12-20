@@ -1,6 +1,6 @@
 {
  "route_id": "MUC-SHA",
- "fetched_at": "2026-12-20T12:31+00:00",
+ "fetched_at": "2026-12-20T21:36+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -70,15 +70,15 @@
   },
   "2026-12-25": {
    "min": {
-    "price": 758,
+    "price": 757,
     "airline": "EW",
     "flight_number": "4494",
     "transfers": 3,
-    "link": "/search/MUC2512SHA1?t=CZ17982042001798408200002980MUCPRNISTPKXSHA_cdcace044203deaf1a740cfcf25cea8d_67299&search_date=20122026&expected_price_uuid=01a29270-1127-8030-ef4b-66229945b054&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Aqdiibh-SLpAyFmMQ4V5Fw&expected_price_source=share&expected_price_currency=eur&expected_price=758"
+    "link": "/search/MUC2512SHA1?t=CZ17982042001798408200002980MUCPRNISTPKXSHA_cdcace044203deaf1a740cfcf25cea8d_67299&search_date=20122026&expected_price_uuid=01a29270-1127-8030-ef4b-66229945b054&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Aqdiibh-SLpAyFmMQ4V5Fw&expected_price_source=share&expected_price_currency=eur&expected_price=757"
    },
    "by_airline": {
     "EW": {
-     "price": 758,
+     "price": 757,
      "flight_number": "4494",
      "transfers": 3
     }
