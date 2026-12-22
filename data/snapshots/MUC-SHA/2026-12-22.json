@@ -1,6 +1,6 @@
 {
  "route_id": "MUC-SHA",
- "fetched_at": "2026-12-22T14:15+00:00",
+ "fetched_at": "2026-12-22T23:06+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -288,6 +288,22 @@
     "U2": {
      "price": 440,
      "flight_number": "8638",
+     "transfers": 2
+    }
+   }
+  },
+  "2027-03-04": {
+   "min": {
+    "price": 404,
+    "airline": "U2",
+    "flight_number": "8642",
+    "transfers": 2,
+    "link": "/search/MUC0403SHA1?t=HO18041952001804319400001650MUCLGWSTNHELPVG_dd56527927d4a7a44854f4f837cb8d96_35752&search_date=22122026&expected_price_uuid=01a29e9f-b4be-8030-627a-b656d19f784c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PooQuc2loOs6MZ3UPGqnzQ&expected_price_source=share&expected_price_currency=eur&expected_price=404"
+   },
+   "by_airline": {
+    "U2": {
+     "price": 404,
+     "flight_number": "8642",
      "transfers": 2
     }
    }

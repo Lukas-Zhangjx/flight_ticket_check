@@ -1,6 +1,6 @@
 {
  "route_id": "SHA-MUC",
- "fetched_at": "2026-12-22T14:15+00:00",
+ "fetched_at": "2026-12-22T23:06+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -16,38 +16,6 @@
     "VN": {
      "price": 381,
      "flight_number": "533",
-     "transfers": 1
-    }
-   }
-  },
-  "2027-02-21": {
-   "min": {
-    "price": 284,
-    "airline": "D7",
-    "flight_number": "331",
-    "transfers": 2,
-    "link": "/search/SHA2102MUC1?t=D718031737001803300000002525PVGKULSAWMUC_a11a96a5938963aaa3c077f6b00cb0ed_25407&search_date=15122026&expected_price_uuid=01a27a2c-8b30-8031-276a-9c5f76c1d055&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DKKBvr3f3VkFuKwXDyn86A&expected_price_source=share&expected_price_currency=eur&expected_price=284"
-   },
-   "by_airline": {
-    "D7": {
-     "price": 284,
-     "flight_number": "331",
-     "transfers": 2
-    }
-   }
-  },
-  "2027-02-20": {
-   "min": {
-    "price": 401,
-    "airline": "EY",
-    "flight_number": "867",
-    "transfers": 1,
-    "link": "/search/SHA2002MUC1?t=EY18031473001803233400001855PVGAUHMUC_cf601809d591723c94b02aec46e71e19_35879&search_date=15122026&expected_price_uuid=01a27a2a-f26e-8030-6447-1bdca026c47a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ijKdMCDrdHUeNH8geWfl4Q&expected_price_source=share&expected_price_currency=eur&expected_price=401"
-   },
-   "by_airline": {
-    "EY": {
-     "price": 401,
-     "flight_number": "867",
      "transfers": 1
     }
    }
