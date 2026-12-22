@@ -1,6 +1,6 @@
 {
  "route_id": "SHA-MUC",
- "fetched_at": "2026-12-22T00:34+00:00",
+ "fetched_at": "2026-12-22T14:15+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -33,22 +33,6 @@
      "price": 284,
      "flight_number": "331",
      "transfers": 2
-    }
-   }
-  },
-  "2027-02-18": {
-   "min": {
-    "price": 398,
-    "airline": "EY",
-    "flight_number": "867",
-    "transfers": 1,
-    "link": "/search/SHA1802MUC1?t=EY18029745001803016800001125PVGAUHMUC_759df27f2bbec55e1e04b33290577d1b_35569&search_date=15122026&expected_price_uuid=01a27a0b-85fe-8031-62e7-25a25644f22b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q4pYKHLZ2JYiT-zOUhgAcg&expected_price_source=share&expected_price_currency=eur&expected_price=398"
-   },
-   "by_airline": {
-    "EY": {
-     "price": 398,
-     "flight_number": "867",
-     "transfers": 1
     }
    }
   },

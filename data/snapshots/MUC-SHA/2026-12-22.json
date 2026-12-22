@@ -1,6 +1,6 @@
 {
  "route_id": "MUC-SHA",
- "fetched_at": "2026-12-22T00:34+00:00",
+ "fetched_at": "2026-12-22T14:15+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -48,22 +48,6 @@
     "VF": {
      "price": 687,
      "flight_number": "42",
-     "transfers": 4
-    }
-   }
-  },
-  "2026-12-22": {
-   "min": {
-    "price": 692,
-    "airline": "PC",
-    "flight_number": "1022",
-    "transfers": 4,
-    "link": "/search/MUC2212SHA1?t=EY17979486001798142100002805MUCSAWKWIAUHBKKPVG_63e1076db2051222b662dec87340d62a_61467&search_date=20122026&expected_price_uuid=01a29270-1127-8030-667e-2f4ad51f951d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D0nQSzoBzJV6R1Lih2m41A&expected_price_source=share&expected_price_currency=eur&expected_price=692"
-   },
-   "by_airline": {
-    "PC": {
-     "price": 692,
-     "flight_number": "1022",
      "transfers": 4
     }
    }
