@@ -1,6 +1,6 @@
 {
  "route_id": "SHA-MUC",
- "fetched_at": "2026-12-24T14:00+00:00",
+ "fetched_at": "2026-12-24T22:53+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
@@ -22,17 +22,33 @@
   },
   "2027-01-10": {
    "min": {
-    "price": 588,
+    "price": 587,
     "airline": "CA",
     "flight_number": "4272",
     "transfers": 3,
-    "link": "/search/SHA1001MUC1?t=CA17995785001799681100002130SHATFUCDGFRAMUC_59013eed7ed7f9ea4ad719787f976286_52094&search_date=24122026&expected_price_uuid=01a2a792-3c23-8031-2cda-f322ad2a35f4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=w_vYj9-lpKw5EezcO1CUFQ&expected_price_source=share&expected_price_currency=eur&expected_price=588"
+    "link": "/search/SHA1001MUC1?t=CA17995785001799681100002130SHATFUCDGFRAMUC_59013eed7ed7f9ea4ad719787f976286_52094&search_date=24122026&expected_price_uuid=01a2a792-3c23-8031-2cda-f322ad2a35f4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=w_vYj9-lpKw5EezcO1CUFQ&expected_price_source=share&expected_price_currency=eur&expected_price=587"
    },
    "by_airline": {
     "CA": {
-     "price": 588,
+     "price": 587,
      "flight_number": "4272",
      "transfers": 3
+    }
+   }
+  },
+  "2027-02-28": {
+   "min": {
+    "price": 396,
+    "airline": "CX",
+    "flight_number": "365",
+    "transfers": 1,
+    "link": "/search/SHA2802MUC1?t=CX18038070001803886500001745PVGHKGMUC_ed844ba37daa3a3f59e2e84d6c138698_34741&search_date=24122026&expected_price_uuid=01a2a8a6-ca1c-8030-afae-66016cddc920&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fWDkRzm0yRgVRSBJ6_LiEQ&expected_price_source=share&expected_price_currency=eur&expected_price=396"
+   },
+   "by_airline": {
+    "CX": {
+     "price": 396,
+     "flight_number": "365",
+     "transfers": 1
     }
    }
   }
