@@ -1,25 +1,9 @@
 {
  "route_id": "SHA-MUC",
- "fetched_at": "2026-12-25T13:58+00:00",
+ "fetched_at": "2026-12-25T22:54+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
-  "2027-01-20": {
-   "min": {
-    "price": 381,
-    "airline": "VN",
-    "flight_number": "533",
-    "transfers": 1,
-    "link": "/search/SHA2001MUC1?t=VN18004587001800511500001300PVGHANMUC_8880fea9e05f9cfad8e7187de6d681c7_33768&search_date=18122026&expected_price_uuid=01a28b10-caa3-8031-2575-a277dc9a6799&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=m233z3jDsN7nPWajbYriog&expected_price_source=share&expected_price_currency=eur&expected_price=381"
-   },
-   "by_airline": {
-    "VN": {
-     "price": 381,
-     "flight_number": "533",
-     "transfers": 1
-    }
-   }
-  },
   "2027-01-10": {
    "min": {
     "price": 587,

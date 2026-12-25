@@ -1,41 +1,9 @@
 {
  "route_id": "MUC-SHA",
- "fetched_at": "2026-12-25T13:58+00:00",
+ "fetched_at": "2026-12-25T22:54+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
-  "2026-12-28": {
-   "min": {
-    "price": 506,
-    "airline": "TK",
-    "flight_number": "42",
-    "transfers": 3,
-    "link": "/search/MUC2812SHA1?t=VF17984652001798647300002615MUCSAWBSZURCSHA_b109d7cba9899e4e6bf900fe766fbb88_44750&search_date=18122026&expected_price_uuid=01a28aab-455d-8030-6081-2296a996c03b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0-rJ5TJ0n8NTW7_LUPBpcw&expected_price_source=share&expected_price_currency=eur&expected_price=506"
-   },
-   "by_airline": {
-    "TK": {
-     "price": 506,
-     "flight_number": "42",
-     "transfers": 3
-    }
-   }
-  },
-  "2026-12-27": {
-   "min": {
-    "price": 613,
-    "airline": "VF",
-    "flight_number": "42",
-    "transfers": 3,
-    "link": "/search/MUC2712SHA1?t=VF17983788001798579500002925MUCSAWBSZURCSHA_cb712d035127ef8e4ce725fb4d32b3a3_54233&search_date=18122026&expected_price_uuid=01a28ab0-0ab6-8030-2ef0-5633da912336&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=j7heK2G9lAa7Xe_7i9_jSQ&expected_price_source=share&expected_price_currency=eur&expected_price=613"
-   },
-   "by_airline": {
-    "VF": {
-     "price": 613,
-     "flight_number": "42",
-     "transfers": 3
-    }
-   }
-  },
   "2026-12-26": {
    "min": {
     "price": 687,
@@ -49,6 +17,22 @@
      "price": 687,
      "flight_number": "42",
      "transfers": 4
+    }
+   }
+  },
+  "2027-01-09": {
+   "min": {
+    "price": 403,
+    "airline": "PC",
+    "flight_number": "1020",
+    "transfers": 2,
+    "link": "/search/MUC0901SHA1?t=CA17994915001799661600002415MUCSAWISTPEKSHA_c6050552baedb85b67942bd480ff00f2_35411&search_date=25122026&expected_price_uuid=01a2add3-bec7-8030-e5a9-2d3852cd9fdf&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Os10Td5NuUSTemA1hGp4Gw&expected_price_source=share&expected_price_currency=eur&expected_price=403"
+   },
+   "by_airline": {
+    "PC": {
+     "price": 403,
+     "flight_number": "1020",
+     "transfers": 2
     }
    }
   },
