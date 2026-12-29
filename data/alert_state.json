@@ -70,7 +70,8 @@
    "2027-02-24": 379,
    "2027-02-25": 413,
    "2027-02-26": 378,
-   "2027-02-28": 390
+   "2027-02-28": 390,
+   "2027-01-29": 463
   },
   "SHA-MUC": {
    "2027-04-04": 340,
@@ -126,20 +127,6 @@
   }
  },
  "seen_rss": [
-  "https://www.urlaubspiraten.de/hotels/hotel-belvedere-grindelwald",
-  "https://www.urlaubspiraten.de/hotels/boho-hotel-prag",
-  "https://www.urlaubspiraten.de/hotels/deutschlandweiter-hotelgutschein-animod",
-  "https://www.urlaubspiraten.de/hotels/koenigshof-hotel-resort-oberstaufen-allgaeu",
-  "https://travel-dealz.de/?p=54500#494737",
-  "https://travel-dealz.de/?post_type=deal&p=330691#494177",
-  "https://travel-dealz.de/?post_type=deal&p=429269",
-  "https://travel-dealz.de/?post_type=deal&p=433035#493663",
-  "https://travel-dealz.de/?post_type=deal&p=433079#494713",
-  "https://travel-dealz.de/?post_type=deal&p=495043",
-  "https://travel-dealz.de/?post_type=deal&p=188700#494001",
-  "https://travel-dealz.de/?post_type=deal&p=495067",
-  "https://travel-dealz.de/?post_type=deal&p=494862",
-  "https://travel-dealz.de/ticker/495040/",
   "https://travel-dealz.de/?post_type=news&p=495032",
   "https://travel-dealz.de/?post_type=deal&p=452792#494332",
   "https://travel-dealz.de/?post_type=article&p=194566#494758",
@@ -625,7 +612,21 @@
   "https://travelfree.info/?p=312278",
   "https://travelfree.info/?p=312299",
   "https://travelfree.info/?p=166929",
-  "https://travelfree.info/?p=315694"
+  "https://travelfree.info/?p=315694",
+  "https://www.urlaubspiraten.de/kreuzfahrten/karibik-msc-opera",
+  "https://www.urlaubspiraten.de/pauschalreisen/grand-hotel-des-illes-borromees",
+  "https://www.fly4free.com/?p=788153",
+  "https://www.fly4free.com/?p=788161",
+  "https://www.fly4free.com/?p=788168",
+  "https://www.fly4free.com/?p=788046",
+  "https://www.fly4free.com/?p=788166",
+  "https://www.fly4free.com/?p=788111",
+  "https://www.fly4free.com/?p=788135",
+  "https://www.fly4free.com/?p=788100",
+  "https://travelfree.info/?p=315811",
+  "https://travelfree.info/?p=3043",
+  "https://travelfree.info/?p=127950",
+  "https://travelfree.info/?p=192762"
  ],
  "seen_feeds": [
   "https://www.urlaubspiraten.de/feed",

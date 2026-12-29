@@ -1,20 +1,20 @@
 {
  "route_id": "SHA-MUC",
- "fetched_at": "2026-12-29T15:09+00:00",
+ "fetched_at": "2026-12-29T23:37+00:00",
  "currency": "EUR",
  "source": "travelpayouts-cache",
  "dates": {
   "2027-01-10": {
    "min": {
-    "price": 487,
+    "price": 488,
     "airline": "MU",
     "flight_number": "285",
     "transfers": 2,
-    "link": "/search/SHA1001MUC1?t=MU17995839001799671200001875PVGTBSSAWMUC_17305b82c32856a4e6f69de17a8d2612_42528&search_date=29122026&expected_price_uuid=01a2bf69-12cc-8030-6afe-29839a07682f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2LFcT5JirNofJSDMLTiRLg&expected_price_source=share&expected_price_currency=eur&expected_price=487"
+    "link": "/search/SHA1001MUC1?t=MU17995839001799671200001875PVGTBSSAWMUC_17305b82c32856a4e6f69de17a8d2612_42528&search_date=29122026&expected_price_uuid=01a2bf69-12cc-8030-6afe-29839a07682f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2LFcT5JirNofJSDMLTiRLg&expected_price_source=share&expected_price_currency=eur&expected_price=488"
    },
    "by_airline": {
     "MU": {
-     "price": 487,
+     "price": 488,
      "flight_number": "285",
      "transfers": 2
     }
